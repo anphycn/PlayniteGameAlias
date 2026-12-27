@@ -1,0 +1,7 @@
+Id: GameAlias_anphy
+Name: 游戏别名 (Game Alias)
+Author: anphy
+Version: 1.0.0
+Module: GameAlias.dll
+Type: GenericPlugin
+Icon: icon.png
